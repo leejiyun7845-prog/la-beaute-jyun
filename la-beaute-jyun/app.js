@@ -195,13 +195,13 @@
 
     var text = buildSummary();
     summary.value = text;
-    autoGrow(summary);
 
     /* SMS link (iOS uses &body=, Android ?body=) */
     smsBtn.href = "sms:" + PHONE + (isIOS ? "&body=" : "?body=") + encodeURIComponent(text);
     talkBtn.href = TALK_URL;
 
     result.classList.add("show");
+    autoGrow(summary);
     stateEl.textContent = "";
     result.scrollIntoView({ block: "center", behavior: "smooth" });
 
