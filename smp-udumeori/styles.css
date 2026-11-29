@@ -270,6 +270,11 @@ ul,ol{margin:0;padding:0;list-style:none}
 .form-aside .phone small{font-size:11.5px;font-weight:500;color:var(--muted);letter-spacing:0}
 .form-aside ul{margin-top:20px;display:grid;gap:8px;font-size:12.8px;color:var(--muted)}
 .form-aside li::before{content:"·  ";color:var(--gold)}
+.consult-room{margin:24px 0 0;position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
+.consult-room img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 45%;transition:transform .7s ease}
+.consult-room:hover img{transform:scale(1.03)}
+.consult-room figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 13px 11px;font-size:12px;font-weight:650;letter-spacing:-.01em;color:var(--ink);background:linear-gradient(180deg,transparent,rgba(0,0,0,.84))}
+.consult-room figcaption span{display:block;margin-top:2px;font-size:10.8px;font-weight:400;color:rgba(244,239,231,.74);letter-spacing:0}
 .form-card{
   border:1px solid var(--line);border-radius:20px;padding:22px 18px;
   background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));
