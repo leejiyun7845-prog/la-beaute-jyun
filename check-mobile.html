@@ -4,6 +4,19 @@
 figure{margin:0}figcaption{color:#ccc;font-size:12px;margin-bottom:6px}
 iframe{border:0;background:#000;display:block}</style></head>
 <body>
-<figure><figcaption>iPhone 13 · 390px</figcaption><iframe src="smp-udumeori/#director" width="390" height="900"></iframe></figure>
-<figure><figcaption>iPhone 15 Pro Max · 430px</figcaption><iframe src="smp-udumeori/#director" width="430" height="900"></iframe></figure>
+<figure><figcaption>iPhone 13 · 390px</figcaption><iframe id="f1" src="smp-udumeori/" width="390" height="820"></iframe></figure>
+<figure><figcaption>iPhone 15 Pro Max · 430px</figcaption><iframe id="f2" src="smp-udumeori/" width="430" height="820"></iframe></figure>
+<script>
+function align(id){
+  var f=document.getElementById(id);
+  f.addEventListener('load',function(){
+    try{
+      var d=f.contentWindow.document;
+      var el=d.querySelector('.dir-extra');
+      if(el){ f.contentWindow.scrollTo(0, el.getBoundingClientRect().top + f.contentWindow.scrollY - 60); }
+    }catch(e){}
+  });
+}
+align('f1'); align('f2');
+</script>
 </body></html>
