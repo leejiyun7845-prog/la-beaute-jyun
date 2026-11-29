@@ -231,10 +231,11 @@ ul,ol{margin:0;padding:0;list-style:none}
 .creds li:last-child{border-bottom:0}
 .creds li b{flex:0 0 74px;font-size:11px;letter-spacing:.08em;color:var(--gold);font-weight:700;text-transform:uppercase}
 .creds li span{color:var(--ink-2)}
-.dir-extra{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px;align-items:start}
+.dir-extra{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px;align-items:stretch}
 .dir-extra figure{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);position:relative}
-.dir-extra img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.dir-extra figure.tall img{aspect-ratio:3/4;object-position:center top}
+.dir-extra img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.dir-extra figure.lecture img{object-position:34% center}
+.dir-extra figure.tall img{object-position:center top}
 .dir-extra figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 8px;font-size:10.5px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.75))}
 
 /* steps */
